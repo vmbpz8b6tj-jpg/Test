@@ -1,41 +1,164 @@
-# « Il m'a quittée le 31 décembre » — Épisode 1
+# 🍓 « Il m'a quittée le 31 décembre » — Épisode 1
 
-Vertical 9:16, 13 plans, environ 1 min 20. Fraise passe de 2026 à 2027 en un an.
+13 plans, environ 84 secondes, format vertical.
 
-## Style (à coller au début de chaque prompt)
+## Mode d'emploi
 
-> Vertical 9:16 cinematic 3D animated film still, realistic textures, expressive big eyes, human-like body with a fruit as the head, detailed real-world set, soft film lighting, shallow depth of field, no text, no logo.
+1. Génère d'abord une image de chaque personnage (partie A).
+2. Copie le bloc de chaque plan (partie B) dans ton générateur, avec l'image des personnages présents. Ils garderont ainsi la même tête partout.
+3. Envoie-moi les clips : je fais le montage, les sous-titres et les effets sonores.
 
-## Personnages (créer une image de référence de chacun, puis la réutiliser dans chaque plan)
+## A. Les personnages
 
-- **Fraise**, l'héroïne : `young woman with a glossy red strawberry head, tiny golden seeds, green leaf crown like short hair, big hazel eyes, freckles, worn beige coat`
-- **Kiwi**, l'ex : `young man with a fuzzy brown kiwi head, thick eyebrows, smug smile, slim navy suit`
-- **Framboise**, la nouvelle : `elegant woman with a deep pink raspberry head, long lashes, silver evening dress`
-- **Mamie Pomme** : `old lady with a wrinkled golden apple head, round glasses, small stem, knitted purple shawl, kind eyes`
-- **Ananas**, l'investisseur : `tall man with a pineapple head, spiky green leaves combed back, burgundy suit`
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Portrait en pied, de face, fond neutre. Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+```
 
-## Plans
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Portrait en pied, de face, fond neutre. Kiwi : jeune homme avec une tête de kiwi brune et duveteuse, sourcils épais.
+```
 
-| # | Durée | Image et mouvement (prompt) | Dialogue |
-|---|---|---|---|
-| 1 | 6 s | Snowy city street at night outside a luxury restaurant, Kiwi drops an old suitcase at Fraise's feet, she looks up in shock, slow push in | **Kiwi :** « Je commence 2027 sans toi, Fraise. Tu me tires vers le bas. » |
-| 2 | 5 s | Close-up on Fraise, snowflakes on her leaves, eyes filling with tears | **Fraise :** « Mais… on avait tout prévu ensemble. » |
-| 3 | 6 s | Seen from the street through the restaurant window: Kiwi and Framboise toast with champagne, Fraise's reflection in the glass | **Kiwi :** « À ma nouvelle vie ! » |
-| 4 | 8 s | Tiny shabby room, clock near midnight, fireworks through the window, Fraise on the floor writes in a notebook, wipes her tears, her look hardens | **Fraise :** « En 2026, j'ai tout donné aux autres. En 2027, je me choisis. » |
-| 5 | 6 s | Before dawn, tiny kitchen, one bulb, Fraise kneads dough, flour in the air, one tart on the table | **Fraise :** « Une tarte. Juste une. C'est un début. » |
-| 6 | 5 s | Cold winter market, fruit-headed passers-by ignore Fraise's small tart stall, she shivers | *(silence, vent)* |
-| 7 | 8 s | Mamie Pomme tastes a slice, freezes, eyes shining, takes Fraise's hand | **Mamie Pomme :** « Qui t'a appris ça ? » **Fraise :** « Personne. Je n'avais plus rien à perdre. » |
-| 8 | 5 s | Same market in spring sunshine, huge queue at the stall, Fraise laughing, fast dolly along the queue | *(musique qui monte)* |
-| 9 | 7 s | Bright office, skyline, Ananas slides a contract across the desk to Fraise in a smart cream blazer | **Ananas :** « Je veux ouvrir dix boutiques avec vous. » |
-| 10 | 6 s | Rainy night, Kiwi in a crumpled suit on the pavement with a cardboard box, phone to his ear | **Kiwi :** « Framboise ? Réponds… s'il te plaît. » |
-| 11 | 6 s | Snowy evening one year later, grand opening of a glowing golden pastry shop, Fraise in a red evening dress cuts a ribbon, crowd claps | *(applaudissements)* |
-| 12 | 9 s | Kiwi, soaked and ashamed, faces Fraise at the shop door; she calmly hands him a small pastry box, then turns away smiling | **Kiwi :** « J'ai fait une erreur. Reprends-moi. » **Fraise :** « Tiens, tu dois avoir faim. Mais ma place… je l'ai déjà donnée. À moi. » |
-| 13 | 7 s | Empty shop after closing, Mamie Pomme removes her glasses and holds an old photo of a baby strawberry; Fraise drops a plate, extreme close-up on her eyes, cut to black | **Mamie Pomme :** « Fraise… il est temps que tu saches qui je suis. » |
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Portrait en pied, de face, fond neutre. Framboise : femme élégante avec une tête de framboise rose foncé, longs cils, robe de soirée argentée.
+```
 
-**Texte final à l'écran :** « Partie 2 ? »
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Portrait en pied, de face, fond neutre. Mamie Pomme : vieille dame avec une tête de pomme dorée et ridée, lunettes rondes, châle violet tricoté, regard doux.
+```
 
-## Publication
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Portrait en pied, de face, fond neutre. Ananas : homme grand avec une tête d'ananas, feuilles coiffées en arrière, costume bordeaux.
+```
 
-- **Texte sur la couverture (plan 1) :** « Il l'a quittée le 31 décembre… »
-- **Légende :** Il pensait qu'elle ne s'en relèverait jamais 🍓 Tu veux la partie 2 ? #aifruit #fruit #histoire #mindset #2027
-- Activer l'étiquette « contenu généré par l'IA ».
+## B. Les plans
+
+### Plan 1 : La rupture (6 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur ; Kiwi : jeune homme avec une tête de kiwi brune et duveteuse, sourcils épais.
+Scène : La nuit, dans une rue enneigée devant un restaurant de luxe, Kiwi en costume bleu marine pose une vieille valise aux pieds de Fraise, qui porte un manteau beige usé. Elle lève les yeux, sous le choc. La caméra avance lentement.
+Kiwi, froid dit en français : « Je commence 2027 sans toi, Fraise. Tu me tires vers le bas. »
+```
+
+### Plan 2 : Le choc (5 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Gros plan sur le visage de Fraise, manteau beige usé, des flocons sur ses feuilles, ses yeux se remplissent de larmes.
+Fraise, voix tremblante dit en français : « Mais… on avait tout prévu ensemble. »
+```
+
+### Plan 3 : La vitrine (6 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Kiwi : jeune homme avec une tête de kiwi brune et duveteuse, sourcils épais ; Framboise : femme élégante avec une tête de framboise rose foncé, longs cils, robe de soirée argentée ; Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Vu depuis la rue enneigée, à travers la vitre du restaurant : Kiwi en costume bleu marine et Framboise trinquent au champagne. Le reflet triste de Fraise apparaît dans la vitre.
+Kiwi, joyeux dit en français : « À ma nouvelle vie ! »
+```
+
+### Plan 4 : Minuit (8 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Petite chambre pauvre, une horloge presque à minuit, des feux d'artifice par la fenêtre. Fraise, assise par terre, écrit dans un carnet, essuie ses larmes, puis son regard devient déterminé.
+Fraise, de plus en plus ferme dit en français : « En 2026, j'ai tout donné aux autres. En 2027, je me choisis. »
+```
+
+### Plan 5 : La première tarte (6 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Avant l'aube, minuscule cuisine éclairée par une seule ampoule. Fraise en tablier pétrit de la pâte, la farine vole, une seule tarte est posée sur la table.
+Fraise, essoufflée dit en français : « Une tarte. Juste une. C'est un début. »
+```
+
+### Plan 6 : Personne (5 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Marché d'hiver glacial, des passants à tête de fruit ignorent le petit stand de tartes de Fraise. Elle grelotte et baisse les yeux.
+Aucun dialogue, seulement les sons de la scène.
+```
+
+### Plan 7 : Mamie Pomme (8 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Mamie Pomme : vieille dame avec une tête de pomme dorée et ridée, lunettes rondes, châle violet tricoté, regard doux ; Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Au stand du marché, Mamie Pomme goûte une part de tarte, se fige, les yeux brillants, puis prend la main de Fraise.
+Mamie Pomme, émue dit en français : « Qui t'a appris ça ? »
+Fraise dit en français : « Personne. Je n'avais plus rien à perdre. »
+```
+
+### Plan 8 : Le succès (5 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Le même marché au printemps, en plein soleil. Une file immense de clients à tête de fruit devant le stand, Fraise rit aux éclats. La caméra longe la file rapidement.
+Aucun dialogue, seulement les sons de la scène.
+```
+
+### Plan 9 : Le contrat (7 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Ananas : homme grand avec une tête d'ananas, feuilles coiffées en arrière, costume bordeaux ; Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Bureau lumineux avec vue sur la ville. Ananas fait glisser un contrat sur la table vers Fraise, en blazer crème élégant. Elle sourit.
+Ananas dit en français : « Je veux ouvrir dix boutiques avec vous. »
+```
+
+### Plan 10 : La chute de Kiwi (6 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Kiwi : jeune homme avec une tête de kiwi brune et duveteuse, sourcils épais.
+Scène : Nuit de pluie, Kiwi assis sur le trottoir, costume froissé et trempé, un carton à côté de lui, téléphone à l'oreille.
+Kiwi, paniqué dit en français : « Framboise ? Réponds… s'il te plaît. »
+```
+
+### Plan 11 : L'inauguration (6 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Soir de neige, un an plus tard. Fraise en robe de soirée rouge coupe le ruban d'une magnifique pâtisserie dorée et illuminée, la foule applaudit.
+Aucun dialogue, seulement les sons de la scène.
+```
+
+### Plan 12 : Le retour (9 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Kiwi : jeune homme avec une tête de kiwi brune et duveteuse, sourcils épais ; Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Devant la porte de la pâtisserie dorée, Kiwi trempé et honteux fait face à Fraise en robe rouge. Calme, elle lui tend une petite boîte à gâteau, puis se retourne en souriant.
+Kiwi, honteux dit en français : « J'ai fait une erreur. Reprends-moi. »
+Fraise, douce et sûre d'elle dit en français : « Tiens, tu dois avoir faim. Mais ma place… je l'ai déjà donnée. À moi. »
+```
+
+### Plan 13 : Le secret (7 s)
+
+```
+Vidéo verticale 9:16, film d'animation 3D de qualité cinéma, textures réalistes, grands yeux expressifs, corps humain avec un fruit à la place de la tête, décor réel très détaillé, lumière de cinéma douce, arrière-plan flou, aucun texte, aucun logo.
+Personnages : Mamie Pomme : vieille dame avec une tête de pomme dorée et ridée, lunettes rondes, châle violet tricoté, regard doux ; Fraise : jeune femme avec une tête de fraise rouge et brillante, petites graines dorées, feuilles vertes comme des cheveux courts, grands yeux noisette, taches de rousseur.
+Scène : Pâtisserie vide après la fermeture. Mamie Pomme retire ses lunettes et tient une vieille photo d'un bébé fraise. Fraise lâche une assiette. Très gros plan sur ses yeux, puis écran noir.
+Mamie Pomme, grave dit en français : « Fraise… il est temps que tu saches qui je suis. »
+```
+
+## C. Publication
+
+- **Texte sur la couverture :** Il l'a quittée le 31 décembre…
+- **Dernier texte à l'écran :** Partie 2 ?
+- **Légende :** Il pensait qu'elle ne s'en relèverait jamais 🍓 Tu veux la partie 2 ? #fruit #histoire #mindset #2027
+- Active l'étiquette « contenu généré par l'IA ».
