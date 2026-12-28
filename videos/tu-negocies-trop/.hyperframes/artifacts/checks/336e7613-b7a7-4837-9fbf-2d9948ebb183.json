@@ -1,0 +1,2667 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "info",
+        "message": "This HTML file has 72 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-hook\"> is a timeline element that contains nested <div id=\"i-hook\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-hook",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-hook\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-debat\"> is a timeline element that contains nested <div id=\"i-debat\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-debat",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-debat\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-avocat\"> is a timeline element that contains nested <div id=\"i-avocat\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-avocat",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-avocat\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-choix\"> is a timeline element that contains nested <div id=\"i-choix\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-choix",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-choix\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-trois\"> is a timeline element that contains nested <div id=\"i-trois\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-trois",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-trois\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-veille\"> is a timeline element that contains nested <div id=\"i-veille\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-veille",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-veille\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-petit\"> is a timeline element that contains nested <div id=\"i-petit\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-petit",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-petit\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-envie\"> is a timeline element that contains nested <div id=\"i-envie\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-envie",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-envie\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-rate\"> is a timeline element that contains nested <div id=\"i-rate\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-rate",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-rate\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s-fin\"> is a timeline element that contains nested <div id=\"i-fin\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s-fin",
+        "dataAttributes": {},
+        "sourceFile": "/tmp/claude-0/s/236172580674/scratchpad/v/film/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s-fin\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 10.92,
+        "selector": "#glow",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 220,
+          "top": 160,
+          "right": 1220,
+          "bottom": 1160,
+          "width": 1000,
+          "height": 1000
+        },
+        "containerSelector": "#bg",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 140
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 220,
+          "y": 160,
+          "width": 1000,
+          "height": 1000
+        },
+        "firstSeen": 10.92,
+        "lastSeen": 65.487,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          10.92,
+          18.2,
+          25.48,
+          32.76,
+          40.04,
+          47.32,
+          54.6,
+          61.88,
+          65.487
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "warning",
+        "time": 10.92,
+        "selector": "#glow",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 220,
+          "top": 160,
+          "right": 1220,
+          "bottom": 1160,
+          "width": 1000,
+          "height": 1000
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 140
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 220,
+          "y": 160,
+          "width": 1000,
+          "height": 1000
+        },
+        "firstSeen": 10.92,
+        "lastSeen": 65.487,
+        "occurrences": 7,
+        "heldMs": 0,
+        "times": [
+          10.92,
+          25.48,
+          32.76,
+          47.32,
+          54.6,
+          61.88,
+          65.487
+        ]
+      },
+      {
+        "selector": "#i-petit > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 150.19,
+          "y": 283.83,
+          "width": 31.62,
+          "height": 63
+        },
+        "time": 40.04,
+        "rect": {
+          "left": 150.19,
+          "top": 283.83,
+          "right": 181.81,
+          "bottom": 346.83,
+          "width": 31.62,
+          "height": 63
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2",
+        "message": "<div> \"2\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.04,
+        "lastSeen": 40.04,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.04
+        ]
+      }
+    ],
+    "duration": 65.52,
+    "samples": [
+      3.64,
+      10.92,
+      18.2,
+      25.48,
+      32.76,
+      40.04,
+      47.32,
+      54.6,
+      61.88,
+      65.487
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.64,
+      18.2,
+      32.76,
+      47.32,
+      61.88
+    ],
+    "checked": 19,
+    "passed": 19
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 27,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Tu n’es pas paresseux.\" (4 words) is on screen 1.23 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Tu n’es pas paresseux.",
+        "selector": "#k0 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 147.2,
+          "y": 1128.09,
+          "width": 605.5999999999999,
+          "height": 63
+        },
+        "time": 0.141,
+        "words": 4,
+        "seconds": 1.232,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 0,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.125,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.25,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 0.374,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 0.499,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 0.624,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 0.874,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 0.998,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 1.123,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 1.248,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 1.373,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.498,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.622,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Tu négocies trop avec\" (4 words) is on screen 1.16 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Tu négocies trop avec",
+        "selector": "#k1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 151.33,
+          "y": 1128.09,
+          "width": 597.33,
+          "height": 63
+        },
+        "time": 1.607,
+        "words": 4,
+        "seconds": 1.163,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 1.248,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.373,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.498,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.622,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 1.747,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 1.872,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 1.997,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 2.371,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 2.496,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 2.621,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 2.746,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 2.87,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.12,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Ce projet qui te\" (4 words) is on screen 0.83 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Ce projet qui te",
+        "selector": "#k8 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 240.83,
+          "y": 1128.09,
+          "width": 418.3399999999999,
+          "height": 63
+        },
+        "time": 9.867,
+        "words": 4,
+        "seconds": 0.835,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 9.61,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.734,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.859,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.984,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 10.109,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 10.234,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 10.358,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 10.483,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 10.608,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 10.733,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.858,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.982,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"tient à cœur :\" (3 words) is on screen 0.70 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "tient à cœur :",
+        "selector": "#k9 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 268.33,
+          "y": 1128.09,
+          "width": 363.33,
+          "height": 63
+        },
+        "time": 10.702,
+        "words": 3,
+        "seconds": 0.702,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 10.358,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.483,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.608,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.733,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 10.858,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 10.982,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 11.107,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 11.232,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 11.357,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 11.482,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.606,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.731,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"À chaque fois,\" (3 words) is on screen 0.76 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "À chaque fois,",
+        "selector": "#k11 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 258.42,
+          "y": 1128.09,
+          "width": 383.13999999999993,
+          "height": 63
+        },
+        "time": 13.206,
+        "words": 3,
+        "seconds": 0.765,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 12.854,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.979,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.104,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.229,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 13.354,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 13.478,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 13.603,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 13.728,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 13.853,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 13.978,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.102,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.227,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"tu as ouvert un\" (4 words) is on screen 0.80 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "tu as ouvert un",
+        "selector": "#k12 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 243.7,
+          "y": 1128.09,
+          "width": 412.58,
+          "height": 63
+        },
+        "time": 13.97,
+        "words": 4,
+        "seconds": 0.803,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 13.603,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.728,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.853,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 13.978,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 14.102,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 14.227,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 14.352,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 14.477,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 14.602,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 14.726,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 14.851,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.976,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.101,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Et dans ce débat,\" (4 words) is on screen 0.94 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Et dans ce débat,",
+        "selector": "#k14 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.42,
+          "y": 1128.09,
+          "width": 469.1600000000001,
+          "height": 63
+        },
+        "time": 15.467,
+        "words": 4,
+        "seconds": 0.937,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 15.101,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.226,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.35,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.475,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 15.6,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 15.725,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 15.85,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 15.974,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 16.099,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 16.224,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 16.349,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 16.474,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.598,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.723,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"ta fatigue a toujours\" (4 words) is on screen 1.17 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "ta fatigue a toujours",
+        "selector": "#k15 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 173.89,
+          "y": 1128.09,
+          "width": 552.2,
+          "height": 63
+        },
+        "time": 16.404,
+        "words": 4,
+        "seconds": 1.17,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 16.099,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.224,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.349,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.474,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 16.598,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 16.723,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 16.848,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 17.098,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 17.222,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 17.347,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 17.472,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 17.597,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.722,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.846,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"On croit que les\" (4 words) is on screen 0.91 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "On croit que les",
+        "selector": "#k17 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 235.27,
+          "y": 1128.09,
+          "width": 429.46000000000004,
+          "height": 63
+        },
+        "time": 19.235,
+        "words": 4,
+        "seconds": 0.905,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 18.97,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.094,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.219,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.344,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 19.469,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 19.594,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 19.718,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 19.843,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 19.968,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 20.093,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 20.218,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.342,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.467,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"ils ont surtout moins\" (4 words) is on screen 1.10 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "ils ont surtout moins",
+        "selector": "#k21 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 167.81,
+          "y": 1128.09,
+          "width": 564.3600000000001,
+          "height": 63
+        },
+        "time": 22.94,
+        "words": 4,
+        "seconds": 1.1,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 22.589,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.714,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.838,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.963,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 23.088,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 23.213,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 23.338,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 23.587,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 23.712,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 23.837,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 23.962,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 24.086,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.211,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.336,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Un.\" (1 word) is on screen 0.23 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Un.",
+        "selector": "#k25 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 404.72,
+          "y": 1128.09,
+          "width": 90.55000000000001,
+          "height": 63
+        },
+        "time": 29.07,
+        "words": 1,
+        "seconds": 0.234,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 28.704,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.829,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 28.954,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.078,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 29.203,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 29.328,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.453,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.578,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Pas le matin,\" (3 words) is on screen 0.66 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Pas le matin,",
+        "selector": "#k27 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 275.33,
+          "y": 1128.09,
+          "width": 349.34,
+          "height": 63
+        },
+        "time": 30.74,
+        "words": 3,
+        "seconds": 0.663,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 30.451,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.576,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.701,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 30.826,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 30.95,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 31.075,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 31.2,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 31.325,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 31.45,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.574,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.699,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"quand ton lit plaide\" (4 words) is on screen 1.04 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "quand ton lit plaide",
+        "selector": "#k28 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 183.16,
+          "y": 1128.09,
+          "width": 533.68,
+          "height": 63
+        },
+        "time": 31.403,
+        "words": 4,
+        "seconds": 1.037,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 31.075,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.2,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.325,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 31.45,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 31.574,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 31.699,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 31.824,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 31.949,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 32.074,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 32.198,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 32.323,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 32.448,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.573,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 32.698,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"et le premier geste.\" (4 words) is on screen 1.12 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "et le premier geste.",
+        "selector": "#k32 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 185.44,
+          "y": 1128.09,
+          "width": 529.1099999999999,
+          "height": 63
+        },
+        "time": 34.819,
+        "words": 4,
+        "seconds": 1.123,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 34.445,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.57,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.694,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.819,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 34.944,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 35.069,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 35.194,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 35.443,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 35.568,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 35.693,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 35.818,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 35.942,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.067,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.192,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Je mets mes baskets\" (4 words) is on screen 1.12 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Je mets mes baskets",
+        "selector": "#v2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 152.98,
+          "y": 887.62,
+          "width": 512.09,
+          "height": 57.98000000000002
+        },
+        "time": 35.069,
+        "words": 4,
+        "seconds": 1.123,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 34.694,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.819,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 34.944,
+            "opacity": 0.33,
+            "heightPx": 49
+          },
+          {
+            "time": 35.069,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 35.194,
+            "opacity": 1,
+            "heightPx": 58
+          },
+          {
+            "time": 35.318,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 35.443,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 35.693,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 35.818,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 35.942,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 36.067,
+            "opacity": 1,
+            "heightPx": 57
+          },
+          {
+            "time": 36.192,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.317,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.442,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Deux.\" (1 word) is on screen 0.25 s (±0.06 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Deux.",
+        "selector": "#k33 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 371.97,
+          "y": 1128.09,
+          "width": 156.05999999999995,
+          "height": 63
+        },
+        "time": 36.442,
+        "words": 1,
+        "seconds": 0.249,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 36.067,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.192,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.317,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.442,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 36.566,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 36.691,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.816,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.941,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Pas une heure de\" (4 words) is on screen 0.87 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Pas une heure de",
+        "selector": "#k35 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 212.97,
+          "y": 1128.09,
+          "width": 474.04999999999995,
+          "height": 63
+        },
+        "time": 38.438,
+        "words": 4,
+        "seconds": 0.873,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 38.064,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.189,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.314,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 38.438,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 38.563,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 38.688,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 38.813,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 38.938,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 39.062,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 39.187,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 39.312,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.437,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.562,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"mets tes baskets.\" (3 words) is on screen 1.00 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "mets tes baskets.",
+        "selector": "#k37 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 212.97,
+          "y": 1128.09,
+          "width": 474.04999999999995,
+          "height": 63
+        },
+        "time": 39.686,
+        "words": 3,
+        "seconds": 0.999,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 39.312,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.437,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.562,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.686,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 39.811,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 39.936,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 40.061,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 40.186,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 40.31,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 40.435,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 40.56,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 40.685,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.81,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.934,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, all at about 25 px (e.g. \"1 h de sport\"): set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "1 h de sport",
+        "selector": "#p0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 138.99,
+          "y": 640.76,
+          "width": 154.43,
+          "height": 31.83
+        },
+        "time": 39.811,
+        "times": [
+          39.811,
+          42.058
+        ],
+        "fontPx": 25.3,
+        "floorPx": 28,
+        "seconds": 3.245,
+        "elements": [
+          {
+            "selector": "#p0",
+            "text": "1 h de sport",
+            "fontPx": 25.3,
+            "time": 39.811,
+            "seconds": 3.245,
+            "sourceFile": "index.html"
+          },
+          {
+            "selector": "#p1",
+            "text": "1 chapitre",
+            "fontPx": 25.3,
+            "time": 42.058,
+            "seconds": 0.998,
+            "sourceFile": "index.html"
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Pas un chapitre :\" (3 words) is on screen 0.87 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Pas un chapitre :",
+        "selector": "#k38 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 223.06,
+          "y": 1128.09,
+          "width": 453.86000000000007,
+          "height": 63
+        },
+        "time": 40.934,
+        "words": 3,
+        "seconds": 0.874,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 40.56,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.685,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.81,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 40.934,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 41.059,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 41.184,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 41.309,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 41.434,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 41.558,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 41.683,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 41.808,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.933,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.058,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"écris une ligne.\" (3 words) is on screen 1.00 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "écris une ligne.",
+        "selector": "#k39 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 243.3,
+          "y": 1128.09,
+          "width": 413.40000000000003,
+          "height": 63
+        },
+        "time": 41.808,
+        "words": 3,
+        "seconds": 0.999,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 41.434,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.558,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.683,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 41.808,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 41.933,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 42.058,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 42.182,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 42.307,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 42.432,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 42.557,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 42.682,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 42.806,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 42.931,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 43.056,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"le premier geste.\" (3 words) is on screen 0.87 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "le premier geste.",
+        "selector": "#k44 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 220.52,
+          "y": 1128.09,
+          "width": 458.95000000000005,
+          "height": 63
+        },
+        "time": 47.174,
+        "words": 3,
+        "seconds": 0.874,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 46.8,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 46.925,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 47.05,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 47.174,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 47.299,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 47.424,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 47.549,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 47.674,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 47.798,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 47.923,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 48.048,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.173,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.298,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Et si tu rates\" (4 words) is on screen 0.87 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Et si tu rates",
+        "selector": "#k46 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 281.22,
+          "y": 1128.09,
+          "width": 337.54999999999995,
+          "height": 63
+        },
+        "time": 49.546,
+        "words": 4,
+        "seconds": 0.873,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 49.171,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.296,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.421,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.546,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 49.67,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 49.795,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 49.92,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 50.045,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 50.17,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 50.294,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 50.419,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 50.544,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 50.669,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Tu ne repars pas\" (4 words) is on screen 0.87 s (±0.06 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Tu ne repars pas",
+        "selector": "#k48 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 226.13,
+          "y": 1128.09,
+          "width": 447.73,
+          "height": 63
+        },
+        "time": 51.293,
+        "words": 4,
+        "seconds": 0.874,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 50.918,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.043,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.168,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.293,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 51.418,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 51.542,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 51.667,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 51.792,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 51.917,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 52.042,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 52.166,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.291,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.416,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Rater une fois,\" (3 words) is on screen 0.75 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "Rater une fois,",
+        "selector": "#k52 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 254.08,
+          "y": 1128.09,
+          "width": 391.8299999999999,
+          "height": 63
+        },
+        "time": 54.163,
+        "words": 3,
+        "seconds": 0.749,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 53.789,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 53.914,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.038,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.163,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 54.288,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 54.413,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 54.538,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 54.662,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 54.787,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 54.912,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 55.037,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 55.162,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"c’est un accident.\" (3 words) is on screen 1.00 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "c’est un accident.",
+        "selector": "#k53 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 210.53,
+          "y": 1128.09,
+          "width": 478.9200000000001,
+          "height": 63
+        },
+        "time": 54.912,
+        "words": 3,
+        "seconds": 0.999,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 54.538,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.662,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.787,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.912,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 55.037,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 55.162,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 55.286,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 55.411,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 55.536,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 55.661,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 55.786,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 55.91,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 56.035,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 56.16,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"ne négocie pas.\" (3 words) is on screen 1.00 s (±0.06 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes, or, if it is a caption timed to speech, put data-track-kind=\"captions\" on its clip or host so this check skips it; see references/motion.md.",
+        "text": "ne négocie pas.",
+        "selector": "#k61 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 237.23,
+          "y": 1128.09,
+          "width": 425.53999999999996,
+          "height": 63
+        },
+        "time": 63.149,
+        "words": 3,
+        "seconds": 0.998,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 62.774,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 62.899,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 63.024,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 63.149,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 63.274,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 63.398,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 63.523,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 63.648,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 63.773,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 63.898,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 64.022,
+            "opacity": 1,
+            "heightPx": 63
+          },
+          {
+            "time": 64.147,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 64.272,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 64.397,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 525
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

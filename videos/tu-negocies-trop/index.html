@@ -1,0 +1,212 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=1080,height=1920"><script src="assets/gsap.min.js"></script><style>*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1920px;background:#14201c;overflow:hidden}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Montserrat;color:#f4ecdb}
+#bg{position:absolute;inset:0;background:#14201c;overflow:hidden}#glow{position:absolute;left:40px;top:300px;width:1000px;height:1000px;border-radius:50%;background:radial-gradient(circle,#2c4a3f 0,rgba(44,74,63,0) 68%)}
+.scene{position:absolute;inset:0;z-index:2}.in{position:absolute;left:120px;top:300px;width:660px;height:740px;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.big{font-weight:900;font-size:92px;line-height:1.04;letter-spacing:-3px}.sm{font-size:84px}.y{color:#ffc83d}
+.rel{position:relative;display:inline-block}#strike{position:absolute;left:-8px;right:-8px;top:56%;height:12px;background:#ffc83d;transform-origin:left}
+.num{flex-shrink:0;font-weight:900;font-size:52px;width:92px;height:92px;border-radius:50%;background:#ffc83d;color:#14201c;display:flex;align-items:center;justify-content:center}
+.b{font-size:42px;font-weight:700;padding:22px 32px;border-radius:34px;max-width:600px}.me{align-self:flex-start;background:#2c4a3f;border-bottom-left-radius:8px}.no{align-self:flex-end;background:#ffc83d;color:#14201c;border-bottom-right-radius:8px;margin-top:-16px}
+.row{display:flex;justify-content:space-between;font-size:44px;font-weight:700}#bar{height:76px;border-radius:38px;background:#ffc83d;overflow:hidden}#barf{display:block;height:100%;background:#f4ecdb;transform-origin:left}
+#i-petit{gap:22px}#i-choix{justify-content:flex-start}#c2{position:absolute;top:0;left:0}#dots{display:grid;grid-template-columns:repeat(5,64px);gap:32px;margin-top:20px}#dots i{width:64px;height:64px;border-radius:50%;background:#f4ecdb}#dots #d12{background:#ffc83d}
+#n3{font-weight:900;font-size:420px;line-height:.9;color:#ffc83d;transform-origin:left}
+#note{background:#f4ecdb;color:#14201c;border-radius:28px;padding:30px 38px;display:flex;flex-direction:column;gap:16px;font-size:46px;font-weight:700}
+.sw{display:flex;flex-direction:column;align-items:flex-start;gap:6px}.pill{font-size:46px;font-weight:700;padding:22px 34px;border-radius:24px;transform-origin:left}.off{background:#2c4a3f}.on{background:#ffc83d;color:#14201c}
+#steps{display:flex;flex-direction:column;align-items:flex-start;height:260px;gap:50px}#steps .pill{height:100px}
+#week{display:flex;justify-content:space-between;transform-origin:left}.day{text-align:center;font-size:34px}.day b{display:block;margin-bottom:14px}.day i{display:flex;align-items:center;justify-content:center;width:78px;height:78px;border-radius:20px;background:#ffc83d;color:#14201c;font-style:normal;font-weight:900;font-size:44px}.day .miss{background:#c4573a}
+#inp{border:5px solid #f4ecdb;border-radius:26px;padding:28px 34px;font-size:46px;font-weight:700}#nn{font-size:74px;letter-spacing:-2px}
+.cap{position:absolute;left:120px;top:1080px;width:660px;height:160px;z-index:5;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:52px;line-height:1.15}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="65.52" data-width="1080" data-height="1920"><div id="bg"><div id="glow"></div></div>
+<section id="s-hook" class="clip scene" data-start="0" data-duration="3.64" data-track-index="1"><div class="in" id="i-hook"><div class="big" id="h1"><span id="pz">Tu n’es pas<br><span class="rel">paresseux.<i id="strike"></i></span></span></div><div class="big y" id="h2">Tu négocies<br>trop.</div></div></section>
+<section id="s-debat" class="clip scene" data-start="3.64" data-duration="9.3" data-track-index="1"><div class="in" id="i-debat"><div class="b me" id="m0">Réveil, 6 h 30</div><div class="b no" id="n0">Encore 5 minutes</div><div class="b me" id="m1">Séance de sport</div><div class="b no" id="n1">Demain</div><div class="b me" id="m2">Mon projet</div><div class="b no" id="n2">Quand j’aurai le temps</div></div></section>
+<section id="s-avocat" class="clip scene" data-start="12.94" data-duration="6.01" data-track-index="1"><div class="in" id="i-avocat"><div class="big sm">Le débat<br>du jour</div><div class="row"><span>Toi</span><span class="y">Ta fatigue</span></div><div id="bar"><i id="barf"></i></div><div class="big y" id="won">Elle gagne.</div></div></section>
+<section id="s-choix" class="clip scene" data-start="18.95" data-duration="6.65" data-track-index="1"><div class="in" id="i-choix"><div class="big sm" id="c1">Plus de<br>volonté ?</div><div class="big sm y" id="c2">Moins de<br>décisions.</div><div id="dots"><i id="d0"></i><i id="d1"></i><i id="d2"></i><i id="d3"></i><i id="d4"></i><i id="d5"></i><i id="d6"></i><i id="d7"></i><i id="d8"></i><i id="d9"></i><i id="d10"></i><i id="d11"></i><i id="d12"></i><i id="d13"></i><i id="d14"></i><i id="d15"></i><i id="d16"></i><i id="d17"></i><i id="d18"></i><i id="d19"></i><i id="d20"></i><i id="d21"></i><i id="d22"></i><i id="d23"></i><i id="d24"></i></div></div></section>
+<section id="s-trois" class="clip scene" data-start="25.6" data-duration="3.21" data-track-index="1"><div class="in" id="i-trois"><div id="n3">3</div><div class="big sm" id="n3t">règles pour ne<br>plus négocier</div></div></section>
+<section id="s-veille" class="clip scene" data-start="28.81" data-duration="7.32" data-track-index="1"><div class="in" id="i-veille"><div class="num">1</div><div class="big">Décide<br>la veille.</div><div id="note"><p id="v0">19 h 00</p><p id="v1">Dans le salon</p><p id="v2">Je mets mes baskets</p></div></div></section>
+<section id="s-petit" class="clip scene" data-start="36.13" data-duration="6.87" data-track-index="1"><div class="in" id="i-petit"><div class="num">2</div><div class="big">Rends-le<br>minuscule.</div><div class="sw"><div class="pill off" id="p0">1 h de sport</div><div class="pill on" id="q0">Mettre mes baskets</div></div><div class="sw"><div class="pill off" id="p1">1 chapitre</div><div class="pill on" id="q1">Écrire une ligne</div></div></div></section>
+<section id="s-envie" class="clip scene" data-start="43.0" data-duration="6.25" data-track-index="1"><div class="in" id="i-envie"><div class="num">3</div><div class="big">Commence<br>avant l’envie.</div><div id="steps"><div class="pill off" id="e0">L’envie</div><div class="pill on" id="e1">Le premier geste</div></div></div></section>
+<section id="s-rate" class="clip scene" data-start="49.25" data-duration="8.64" data-track-index="1"><div class="in" id="i-rate"><div class="big">Un jour raté ?<br><span class="y" id="r1">Tu reprends.</span></div><div id="week"><div class="day"><b>L</b><i id="w0" class="">✓</i></div><div class="day"><b>M</b><i id="w1" class="">✓</i></div><div class="day"><b>M</b><i id="w2" class="">✓</i></div><div class="day"><b>J</b><i id="w3" class="miss"></i></div><div class="day"><b>V</b><i id="w4" class="">✓</i></div><div class="day"><b>S</b><i id="w5" class="">✓</i></div><div class="day"><b>D</b><i id="w6" class="">✓</i></div></div></div></section>
+<section id="s-fin" class="clip scene" data-start="57.89" data-duration="7.63" data-track-index="1"><div class="in" id="i-fin"><div class="big">Une seule<br>chose pour<br>demain.</div><div id="inp"><span id="ty">Demain, je…</span></div><div class="big y" id="nn">Ne négocie pas.</div></div></section>
+<div class="clip cap" id="k0" data-start="0.120" data-duration="1.234" data-track-index="3"><span>Tu n’es pas paresseux.</span></div>
+<div class="clip cap" id="k1" data-start="1.578" data-duration="1.170" data-track-index="3"><span>Tu négocies trop avec</span></div>
+<div class="clip cap" id="k2" data-start="2.752" data-duration="0.630" data-track-index="3"><span>toi-même.</span></div>
+<div class="clip cap" id="k3" data-start="3.886" data-duration="1.630" data-track-index="3"><span>Regarde ta journée d’hier.</span></div>
+<div class="clip cap" id="k4" data-start="5.740" data-duration="1.056" data-track-index="3"><span>Le réveil sonne :</span></div>
+<div class="clip cap" id="k5" data-start="6.800" data-duration="1.406" data-track-index="3"><span>encore cinq minutes.</span></div>
+<div class="clip cap" id="k6" data-start="8.430" data-duration="0.605" data-track-index="3"><span>Le sport :</span></div>
+<div class="clip cap" id="k7" data-start="9.039" data-duration="0.583" data-track-index="3"><span>demain.</span></div>
+<div class="clip cap" id="k8" data-start="9.846" data-duration="0.844" data-track-index="3"><span>Ce projet qui te</span></div>
+<div class="clip cap" id="k9" data-start="10.694" data-duration="0.694" data-track-index="3"><span>tient à cœur :</span></div>
+<div class="clip cap" id="k10" data-start="11.393" data-duration="1.293" data-track-index="3"><span>quand j’aurai le temps.</span></div>
+<div class="clip cap" id="k11" data-start="13.190" data-duration="0.760" data-track-index="3"><span>À chaque fois,</span></div>
+<div class="clip cap" id="k12" data-start="13.954" data-duration="0.811" data-track-index="3"><span>tu as ouvert un</span></div>
+<div class="clip cap" id="k13" data-start="14.769" data-duration="0.452" data-track-index="3"><span>débat.</span></div>
+<div class="clip cap" id="k14" data-start="15.445" data-duration="0.943" data-track-index="3"><span>Et dans ce débat,</span></div>
+<div class="clip cap" id="k15" data-start="16.392" data-duration="1.153" data-track-index="3"><span>ta fatigue a toujours</span></div>
+<div class="clip cap" id="k16" data-start="17.549" data-duration="1.148" data-track-index="3"><span>le meilleur avocat.</span></div>
+<div class="clip cap" id="k17" data-start="19.201" data-duration="0.902" data-track-index="3"><span>On croit que les</span></div>
+<div class="clip cap" id="k18" data-start="20.107" data-duration="1.382" data-track-index="3"><span>gens disciplinés ont plus</span></div>
+<div class="clip cap" id="k19" data-start="21.493" data-duration="0.736" data-track-index="3"><span>de volonté.</span></div>
+<div class="clip cap" id="k20" data-start="22.453" data-duration="0.454" data-track-index="3"><span>Souvent,</span></div>
+<div class="clip cap" id="k21" data-start="22.911" data-duration="1.116" data-track-index="3"><span>ils ont surtout moins</span></div>
+<div class="clip cap" id="k22" data-start="24.031" data-duration="1.318" data-track-index="3"><span>de décisions à prendre.</span></div>
+<div class="clip cap" id="k23" data-start="25.853" data-duration="1.275" data-track-index="3"><span>Alors voici trois règles</span></div>
+<div class="clip cap" id="k24" data-start="27.132" data-duration="1.427" data-track-index="3"><span>pour arrêter de négocier.</span></div>
+<div class="clip cap" id="k25" data-start="29.063" data-duration="0.236" data-track-index="3"><span>Un.</span></div>
+<div class="clip cap" id="k26" data-start="29.303" data-duration="1.174" data-track-index="3"><span>Décide la veille.</span></div>
+<div class="clip cap" id="k27" data-start="30.701" data-duration="0.682" data-track-index="3"><span>Pas le matin,</span></div>
+<div class="clip cap" id="k28" data-start="31.387" data-duration="1.025" data-track-index="3"><span>quand ton lit plaide</span></div>
+<div class="clip cap" id="k29" data-start="32.417" data-duration="0.684" data-track-index="3"><span>contre toi.</span></div>
+<div class="clip cap" id="k30" data-start="33.325" data-duration="0.846" data-track-index="3"><span>Choisis l’heure,</span></div>
+<div class="clip cap" id="k31" data-start="34.175" data-duration="0.546" data-track-index="3"><span>l’endroit,</span></div>
+<div class="clip cap" id="k32" data-start="34.726" data-duration="1.146" data-track-index="3"><span>et le premier geste.</span></div>
+<div class="clip cap" id="k33" data-start="36.376" data-duration="0.277" data-track-index="3"><span>Deux.</span></div>
+<div class="clip cap" id="k34" data-start="36.657" data-duration="1.455" data-track-index="3"><span>Rends-le ridiculement petit.</span></div>
+<div class="clip cap" id="k35" data-start="38.336" data-duration="0.883" data-track-index="3"><span>Pas une heure de</span></div>
+<div class="clip cap" id="k36" data-start="39.223" data-duration="0.361" data-track-index="3"><span>sport :</span></div>
+<div class="clip cap" id="k37" data-start="39.589" data-duration="1.035" data-track-index="3"><span>mets tes baskets.</span></div>
+<div class="clip cap" id="k38" data-start="40.848" data-duration="0.897" data-track-index="3"><span>Pas un chapitre :</span></div>
+<div class="clip cap" id="k39" data-start="41.749" data-duration="0.998" data-track-index="3"><span>écris une ligne.</span></div>
+<div class="clip cap" id="k40" data-start="43.251" data-duration="0.326" data-track-index="3"><span>Trois.</span></div>
+<div class="clip cap" id="k41" data-start="43.581" data-duration="1.223" data-track-index="3"><span>Commence avant d’en avoir</span></div>
+<div class="clip cap" id="k42" data-start="44.809" data-duration="0.426" data-track-index="3"><span>envie.</span></div>
+<div class="clip cap" id="k43" data-start="45.459" data-duration="1.579" data-track-index="3"><span>L’envie arrive souvent après</span></div>
+<div class="clip cap" id="k44" data-start="47.042" data-duration="0.978" data-track-index="3"><span>le premier geste.</span></div>
+<div class="clip cap" id="k45" data-start="48.024" data-duration="0.969" data-track-index="3"><span>Rarement avant.</span></div>
+<div class="clip cap" id="k46" data-start="49.497" data-duration="0.844" data-track-index="3"><span>Et si tu rates</span></div>
+<div class="clip cap" id="k47" data-start="50.345" data-duration="0.661" data-track-index="3"><span>un jour ?</span></div>
+<div class="clip cap" id="k48" data-start="51.230" data-duration="0.828" data-track-index="3"><span>Tu ne repars pas</span></div>
+<div class="clip cap" id="k49" data-start="52.062" data-duration="0.436" data-track-index="3"><span>de zéro.</span></div>
+<div class="clip cap" id="k50" data-start="52.502" data-duration="0.632" data-track-index="3"><span>Tu reprends,</span></div>
+<div class="clip cap" id="k51" data-start="53.138" data-duration="0.683" data-track-index="3"><span>c’est tout.</span></div>
+<div class="clip cap" id="k52" data-start="54.045" data-duration="0.829" data-track-index="3"><span>Rater une fois,</span></div>
+<div class="clip cap" id="k53" data-start="54.878" data-duration="0.986" data-track-index="3"><span>c’est un accident.</span></div>
+<div class="clip cap" id="k54" data-start="55.868" data-duration="0.621" data-track-index="3"><span>Abandonner,</span></div>
+<div class="clip cap" id="k55" data-start="56.493" data-duration="1.138" data-track-index="3"><span>c’est une décision.</span></div>
+<div class="clip cap" id="k56" data-start="58.135" data-duration="0.452" data-track-index="3"><span>Ce soir,</span></div>
+<div class="clip cap" id="k57" data-start="58.591" data-duration="1.213" data-track-index="3"><span>choisis une seule chose</span></div>
+<div class="clip cap" id="k58" data-start="59.808" data-duration="0.755" data-track-index="3"><span>pour demain.</span></div>
+<div class="clip cap" id="k59" data-start="60.787" data-duration="1.501" data-track-index="3"><span>Écris-la en commentaire.</span></div>
+<div class="clip cap" id="k60" data-start="62.512" data-duration="0.572" data-track-index="3"><span>Et demain,</span></div>
+<div class="clip cap" id="k61" data-start="63.088" data-duration="0.933" data-track-index="3"><span>ne négocie pas.</span></div>
+<audio id="voice" src="assets/voice.wav" data-start="0" data-track-index="5" data-volume="1"></audio>
+<audio id="fx0" src="assets/impact-bass-1.mp3" data-start="1.578" data-duration="1.2" data-track-index="6" data-volume="0.35"></audio>
+<audio id="fx1" src="assets/pop.mp3" data-start="6.893" data-duration="0.4" data-track-index="7" data-volume="0.22"></audio>
+<audio id="fx2" src="assets/pop.mp3" data-start="9.130" data-duration="0.4" data-track-index="6" data-volume="0.22"></audio>
+<audio id="fx3" src="assets/pop.mp3" data-start="11.473" data-duration="0.4" data-track-index="7" data-volume="0.22"></audio>
+<audio id="fx4" src="assets/pop.mp3" data-start="17.775" data-duration="0.4" data-track-index="6" data-volume="0.22"></audio>
+<audio id="fx5" src="assets/impact-bass-1.mp3" data-start="26.479" data-duration="1.2" data-track-index="7" data-volume="0.35"></audio>
+<audio id="fx6" src="assets/pop.mp3" data-start="33.764" data-duration="0.4" data-track-index="6" data-volume="0.22"></audio>
+<audio id="fx7" src="assets/pop.mp3" data-start="34.223" data-duration="0.4" data-track-index="7" data-volume="0.22"></audio>
+<audio id="fx8" src="assets/pop.mp3" data-start="34.938" data-duration="0.4" data-track-index="6" data-volume="0.22"></audio>
+<audio id="fx9" src="assets/pop.mp3" data-start="39.671" data-duration="0.4" data-track-index="7" data-volume="0.22"></audio>
+<audio id="fx10" src="assets/pop.mp3" data-start="41.833" data-duration="0.4" data-track-index="6" data-volume="0.22"></audio>
+<audio id="fx11" src="assets/whoosh-short.mp3" data-start="46.734" data-duration="0.6" data-track-index="7" data-volume="0.25"></audio>
+<audio id="fx12" src="assets/pop.mp3" data-start="52.707" data-duration="0.4" data-track-index="6" data-volume="0.22"></audio>
+<audio id="fx13" src="assets/pop.mp3" data-start="60.817" data-duration="0.4" data-track-index="7" data-volume="0.22"></audio>
+<audio id="fx14" src="assets/impact-bass-1.mp3" data-start="63.110" data-duration="1.2" data-track-index="6" data-volume="0.35"></audio>
+</div><script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});
+tl.fromTo("#i-debat",{y:90,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},3.64);
+tl.to("#glow",{x:180,y:-140,duration:2.4,ease:"sine.inOut"},3.64);
+tl.fromTo("#i-avocat",{y:90,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},12.94);
+tl.to("#glow",{x:-60,y:200,duration:2.4,ease:"sine.inOut"},12.94);
+tl.fromTo("#i-choix",{y:90,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},18.95);
+tl.to("#glow",{x:140,y:-60,duration:2.4,ease:"sine.inOut"},18.95);
+tl.fromTo("#i-trois",{y:90,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},25.6);
+tl.to("#glow",{x:-160,y:120,duration:2.4,ease:"sine.inOut"},25.6);
+tl.fromTo("#i-veille",{y:90,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},28.81);
+tl.to("#glow",{x:180,y:-140,duration:2.4,ease:"sine.inOut"},28.81);
+tl.fromTo("#i-petit",{y:90,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},36.13);
+tl.to("#glow",{x:-60,y:200,duration:2.4,ease:"sine.inOut"},36.13);
+tl.fromTo("#i-envie",{y:90,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},43.0);
+tl.to("#glow",{x:140,y:-60,duration:2.4,ease:"sine.inOut"},43.0);
+tl.fromTo("#i-rate",{y:90,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},49.25);
+tl.to("#glow",{x:-160,y:120,duration:2.4,ease:"sine.inOut"},49.25);
+tl.fromTo("#i-fin",{y:90,opacity:0},{y:0,opacity:1,duration:.4,ease:"power3.out"},57.89);
+tl.to("#glow",{x:180,y:-140,duration:2.4,ease:"sine.inOut"},57.89);
+tl.fromTo("#strike",{scaleX:0},{scaleX:1,duration:.3,ease:"power2.out"},0.741);tl.to("#h1",{opacity:.35,duration:.3},1.578);
+tl.fromTo("#h2",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},1.578);
+tl.fromTo("#m0",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},5.74);
+tl.fromTo("#n0",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},6.863);
+tl.fromTo("#m1",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},8.43);
+tl.fromTo("#n1",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},9.1);
+tl.fromTo("#m2",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},9.846);
+tl.fromTo("#n2",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},11.443);
+tl.fromTo("#barf",{scaleX:.5},{scaleX:.12,duration:1.9,ease:"power2.inOut"},15.445);
+tl.fromTo("#won",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},17.745);
+tl.to("#c1",{opacity:0,y:-40,duration:.25},22.453);tl.fromTo("#c2",{opacity:0,y:40},{opacity:1,y:0,duration:.3},22.653);
+tl.fromTo("#d0",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.201);
+tl.to("#d0",{scale:0,duration:.25},22.953);
+tl.fromTo("#d1",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.551000000000002);
+tl.to("#d1",{scale:0,duration:.25},23.503);
+tl.fromTo("#d2",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.901);
+tl.to("#d2",{scale:0,duration:.25},24.053);
+tl.fromTo("#d3",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},20.251);
+tl.to("#d3",{scale:0,duration:.25},23.352999999999998);
+tl.fromTo("#d4",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.351);
+tl.to("#d4",{scale:0,duration:.25},23.903);
+tl.fromTo("#d5",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.701);
+tl.to("#d5",{scale:0,duration:.25},23.203);
+tl.fromTo("#d6",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},20.051000000000002);
+tl.to("#d6",{scale:0,duration:.25},23.753);
+tl.fromTo("#d7",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},20.401);
+tl.to("#d7",{scale:0,duration:.25},23.053);
+tl.fromTo("#d8",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.501);
+tl.to("#d8",{scale:0,duration:.25},23.602999999999998);
+tl.fromTo("#d9",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.851);
+tl.to("#d9",{scale:0,duration:.25},24.153);
+tl.fromTo("#d10",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},20.201);
+tl.to("#d10",{scale:0,duration:.25},23.453);
+tl.fromTo("#d11",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.301000000000002);
+tl.to("#d11",{scale:0,duration:.25},24.003);
+tl.fromTo("#d12",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.651);
+tl.fromTo("#d13",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},20.001);
+tl.to("#d13",{scale:0,duration:.25},23.852999999999998);
+tl.fromTo("#d14",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},20.351);
+tl.to("#d14",{scale:0,duration:.25},23.153);
+tl.fromTo("#d15",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.451);
+tl.to("#d15",{scale:0,duration:.25},23.703);
+tl.fromTo("#d16",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.801000000000002);
+tl.to("#d16",{scale:0,duration:.25},23.003);
+tl.fromTo("#d17",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},20.151);
+tl.to("#d17",{scale:0,duration:.25},23.553);
+tl.fromTo("#d18",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.251);
+tl.to("#d18",{scale:0,duration:.25},24.102999999999998);
+tl.fromTo("#d19",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.601);
+tl.to("#d19",{scale:0,duration:.25},23.403);
+tl.fromTo("#d20",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.951);
+tl.to("#d20",{scale:0,duration:.25},23.953);
+tl.fromTo("#d21",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},20.301000000000002);
+tl.to("#d21",{scale:0,duration:.25},23.253);
+tl.fromTo("#d22",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.401);
+tl.to("#d22",{scale:0,duration:.25},23.803);
+tl.fromTo("#d23",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},19.751);
+tl.to("#d23",{scale:0,duration:.25},23.102999999999998);
+tl.fromTo("#d24",{scale:0},{scale:1,duration:.3,ease:"back.out(2)"},20.101);
+tl.to("#d24",{scale:0,duration:.25},23.653);
+tl.to("#d12",{scale:2.2,duration:.5,ease:"back.out(2)"},24.253);
+tl.fromTo("#n3",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},26.479);
+tl.to("#n3",{scale:1.12,duration:2,ease:"none"},26.829);
+tl.fromTo("#v0",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},33.734);
+tl.fromTo("#v1",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},34.193);
+tl.fromTo("#v2",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},34.908);
+tl.fromTo("#note",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},30.701);
+tl.fromTo("#p0",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},38.336);
+tl.to("#p0",{scale:.72,opacity:.6,duration:.3},39.541);
+tl.fromTo("#q0",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},39.641);
+tl.fromTo("#p1",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},40.848);
+tl.to("#p1",{scale:.72,opacity:.6,duration:.3},41.702999999999996);
+tl.fromTo("#q1",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},41.803);
+tl.to("#e0",{y:150,duration:.55,ease:"power3.inOut"},46.734);tl.to("#e1",{y:-150,duration:.55,ease:"power3.inOut"},46.734);
+tl.fromTo("#w0",{scale:0},{scale:1,duration:.28,ease:"back.out(2)"},49.497);
+tl.fromTo("#w1",{scale:0},{scale:1,duration:.28,ease:"back.out(2)"},49.597);
+tl.fromTo("#w2",{scale:0},{scale:1,duration:.28,ease:"back.out(2)"},49.697);
+tl.fromTo("#w3",{scale:0},{scale:1,duration:.28,ease:"back.out(2)"},50.027);
+tl.fromTo("#w4",{scale:0},{scale:1,duration:.28,ease:"back.out(2)"},52.677);
+tl.fromTo("#w5",{scale:0},{scale:1,duration:.28,ease:"back.out(2)"},52.857);
+tl.fromTo("#w6",{scale:0},{scale:1,duration:.28,ease:"back.out(2)"},53.037);
+tl.fromTo("#r1",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},52.677);
+tl.to("#w3",{backgroundColor:"#5a5346",duration:.3},54.045);tl.to("#week",{scale:1.06,duration:3,ease:"none"},54.045);
+tl.fromTo("#inp",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},60.787);
+tl.fromTo("#ty",{opacity:.3},{opacity:1,duration:.4,repeat:1,yoyo:true},61.187);
+tl.fromTo("#nn",{opacity:0,scale:.8,y:24},{opacity:1,scale:1,y:0,duration:.32,ease:"back.out(1.7)"},63.11);
+window.__timelines["main"]=tl;</script></body></html>
